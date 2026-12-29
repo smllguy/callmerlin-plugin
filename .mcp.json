@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "callmerlin": {
+      "url": "https://mcp.callmerlin.app",
+      "headers": {
+        "Authorization": "Bearer ${CALLMERLIN_API_KEY}"
+      }
+    }
+  }
+}

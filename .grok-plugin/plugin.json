@@ -1,0 +1,22 @@
+{
+  "name": "callmerlin",
+  "displayName": "CallMerlin",
+  "description": "EU execution layer for business systems: recent calls, cases, cash-in, SEPA, approvals, workflows and phone missions under PIN rights with human approval before writes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Small Guy B.V.",
+    "email": "robert@callmerlin.app",
+    "url": "https://callmerlin.app"
+  },
+  "homepage": "https://docs.callmerlin.app/en/docs/api",
+  "repository": "https://github.com/smllguy/callmerlin-plugin",
+  "license": "MIT",
+  "keywords": [
+    "callmerlin",
+    "callmerlin mcp",
+    "callmerlin calls",
+    "callmerlin cases"
+  ],
+  "logo": "assets/logo.png",
+  "category": "productivity"
+}

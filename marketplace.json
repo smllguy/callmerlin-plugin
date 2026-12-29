@@ -1,0 +1,27 @@
+{
+  "name": "callmerlin",
+  "displayName": "CallMerlin",
+  "description": "EU execution layer for business systems: recent calls, cases, cash-in, SEPA, approvals and workflows under PIN rights.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Small Guy B.V.",
+    "url": "https://callmerlin.app"
+  },
+  "homepage": "https://docs.callmerlin.app/en/docs/api",
+  "repository": "https://github.com/smllguy/callmerlin-plugin",
+  "license": "MIT",
+  "keywords": [
+    "callmerlin",
+    "callmerlin mcp",
+    "callmerlin calls",
+    "callmerlin cases"
+  ],
+  "domains": ["callmerlin.app", "mcp.callmerlin.app", "docs.callmerlin.app"],
+  "category": "productivity",
+  "source": {
+    "source": "url",
+    "url": "https://github.com/smllguy/callmerlin-plugin.git",
+    "sha": "REPLACE_WITH_FULL_40_CHAR_SHA_AFTER_PUSH"
+  },
+  "notes": "Catalog entry for xai-org/plugin-marketplace. Prefer moving under a callmerlin org later for faster review."
+}
