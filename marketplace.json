@@ -21,7 +21,7 @@
   "source": {
     "source": "url",
     "url": "https://github.com/smllguy/callmerlin-plugin.git",
-    "sha": "252befa273b6dee4ff27f96ed7efbc44e28d77eb"
+    "sha": "f9b0eb05bbc99ebcd5a2b8250132349bb2313515"
   },
   "notes": "Catalog entry for xai-org/plugin-marketplace. Prefer moving under a callmerlin org later for faster review."
 }
